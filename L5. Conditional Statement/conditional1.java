@@ -5,21 +5,11 @@ public class conditional1 {
      int i = 4;
     // switch (expression)--> byte, short, int char, Enumeration
     switch (i) {
-         case 1:
-             System.out.println("i is 1");
-             break;
-         case 2:
-            System.out.println("i is 2");
-            break;
-         case 3:
-            System.out.println("i is 3");
-            break;
-         case 4:
-            System.out.println("i is 4");
-            break;
-         default:
-             System.out.println("i is greater than 4");
-             break;
+         case 1 -> System.out.println("i is 1");
+         case 2 -> System.out.println("i is 2");
+         case 3 -> System.out.println("i is 3");
+         case 4 -> System.out.println("i is 4");
+         default -> System.out.println("i is greater than 4");
      }
    } 
    } 
